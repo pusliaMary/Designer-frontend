@@ -1,0 +1,50 @@
+@use "@/app/styles/vars.scss" as *;
+
+
+.swiper {
+    height: 90vh;
+    width:100%;
+
+            
+}
+
+.buttonNext, .buttonPrev {
+                opacity: 0.5;
+                    
+                }
+                    
+.buttonNext:hover, 
+.buttonPrev:hover {
+                opacity: 1;
+            }
+
+
+    
+ .imageContainer {
+        position: relative;
+        width: 90%;
+        height: 100%;
+        overflow: hidden;
+
+            .blurredImg {
+                position: absolute;
+                width: 100%;
+                max-width: 100%;
+                height: 100%;
+                filter: blur(90px);
+                z-index: 1;
+            }
+    }
+
+    .mobileSliderImg{
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+    z-index: 1;
+
+    &.cover {
+        object-fit:contain;
+    }
+    }
+

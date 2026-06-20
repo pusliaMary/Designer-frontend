@@ -1,0 +1,78 @@
+@use "@/app/styles/vars.scss" as *;
+@use "@/app/styles/media-queries.scss" as *;
+
+.photoFigure {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 490px;
+  gap: 0.5rem;
+  overflow: hidden;
+
+  .textContainer {
+    z-index: 15;
+    padding: 1rem 0;
+    background: rgb(255, 255, 255);
+    background: linear-gradient(0deg,
+        rgba(255, 255, 255, 1) 0%,
+        rgba(255, 255, 255, 1) 77%,
+        rgba(255, 255, 255, 0.8797975352112676) 86%,
+        rgba(255, 255, 255, 0.6121919014084507) 92%,
+        rgba(255, 255, 255, 0) 100%);
+    transition: transform 0.7s ease;
+    min-height: 150px;
+    width: 100%;
+
+    &.blurred {
+      transition: transform 0.7s ease;
+      transform: translateY(-100%);
+
+      @include tablet-m {
+        transform: translateY(-80%);
+      }
+    }
+
+    .projectTitle {
+      font-weight: 600;
+    }
+
+    .projectRedesign {
+      font-weight: 600;
+      color: var(--gray-dark-color);
+
+      &::first-letter {
+        text-transform: uppercase;
+      }
+    }
+
+    .photoText {
+      text-indent: var(--text-indent);
+      width: 100%;
+    }
+  }
+  
+  .showMoreBtn {
+    position: absolute;
+    background: rgb(255, 255, 255);
+    background: linear-gradient(0deg,
+        rgba(255, 255, 255, 1) 0%,
+        rgba(255, 255, 255, 1) 77%,
+        rgba(255, 255, 255, 0.8797975352112676) 86%,
+        rgba(255, 255, 255, 0.6121919014084507) 90%,
+        rgba(255, 255, 255, 0) 100%);
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    z-index: 20;
+    width: 100%;
+    height: 45px;
+
+    .iconUp {
+      rotate: 180deg;
+    }
+  }
+  
+}
+

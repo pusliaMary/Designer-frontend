@@ -1,0 +1,41 @@
+@use "@/app/styles/media-queries" as *;
+
+.root {
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 12px;
+  width: 100%;
+
+  @include mobile-m {
+    padding: 14px;
+  }
+
+  @include mobile-l {
+    padding: 16px;
+  }
+
+  @include mobile-xl {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 18px;
+  }
+
+  @include tablet-m {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    padding: 20px;
+  }
+
+  @include tablet-l {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include desktop-m {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

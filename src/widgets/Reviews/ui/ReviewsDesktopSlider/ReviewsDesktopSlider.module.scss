@@ -1,0 +1,64 @@
+@use "@/app/styles/media-queries.scss" as *;
+
+.desktopOnly {
+    display: none;
+
+    @include tablet-l {
+        display: flex;
+    }
+}
+
+.viewportWrap {
+    position: relative;
+    width: 100%;
+    padding: 0 88px;
+}
+
+.viewportWrapFull {
+    padding: 0;
+}
+
+.iconButton {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 72px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    appearance: none;
+    background-color: rgb(255 255 255 / 32%);
+    color: var(--gray-dark-color);
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    z-index: 2;
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+    &:first-child {
+        left: 0;
+    }
+
+    &:last-child {
+        right: 0;
+    }
+
+    &:hover {
+        background-color: rgb(255 255 255 / 55%);
+    }
+}
+
+.swiper {
+    width: 100%;
+}
+
+.page {
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.slide {
+    min-width: 0;
+}

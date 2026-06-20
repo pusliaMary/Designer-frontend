@@ -1,0 +1,16 @@
+@use "@/app/styles/mixin.scss" as *;
+
+.serviceForm_container {
+  @include modal-style;
+
+  .serviceForm {
+    @include form-style;
+
+    button {
+      width: auto;
+      max-width: 150px;
+      margin: 0 auto;
+      display: block;
+    }
+  }
+}

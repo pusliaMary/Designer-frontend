@@ -1,0 +1,17 @@
+@use "@/app/styles/media-queries.scss" as *;
+
+.mobileOnly {
+    display: flex;
+
+    @include tablet-l {
+        display: none;
+    }
+}
+
+.swiper {
+    width: 100%;
+}
+
+.slide {
+    width: 100%;
+}

@@ -1,0 +1,78 @@
+.container {
+  position: relative;
+  height: 100%;
+  
+  
+
+  .afterLabel,  .beforeLabel{
+    position: absolute; 
+    top: 10px;
+    padding: .25rem .5rem; 
+    text-transform: var(--text-uppercase);
+    font-family: var(--font-lato);
+    font-size: var(--font-size-xs); 
+    color: var(--text-color);
+    background-color: var(--gray-light-color);
+  }
+
+  .beforeLabel {
+    left: 10px;
+  }
+
+  .afterLabel {
+    
+    right: 10px;
+  }
+
+  .afterWrapper {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    overflow: hidden;
+    width: calc(100% - var(--slider-position));
+    will-change: width; 
+  }
+
+  .beforeImage, .afterImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none; 
+    
+  }
+  
+  .slider {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background-color: var(--white); 
+    cursor: ew-resize;
+    z-index: 10;
+    will-change: left; 
+    transform: translateX(-50%); 
+    transition: left 0.1s ease;
+    
+    &.dragging {
+      transition: none; 
+    }
+  }
+  
+  .sliderHandle {
+    position: absolute;
+    top: 50%; 
+    width: 32px;
+    height: 32px;
+    background-color: var(--white);
+    border-radius: 50%;
+    transform: translateY(-50%);
+
+    &:hover {
+      transform: translateY(-50%) scale(1.2);
+    }
+  }
+}

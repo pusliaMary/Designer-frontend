@@ -1,0 +1,23 @@
+@use "@/app/styles/media-queries.scss" as *;
+@use "@/app/styles/mixin.scss" as *;
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--font-lato);
+  font-size: var(--font-size-xxs);
+  line-height: 1.2;
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-color);
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
+
+  @include tablet-m {
+    font-size: var(--font-size-xs);
+  }
+}

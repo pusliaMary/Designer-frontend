@@ -1,0 +1,16 @@
+.imageCounter {
+  color: var(--text-color);
+}
+
+.errorMessage {
+  color: var(--error-color);
+  font-size: var(--font-size-xs);
+  margin-top: 4px;
+}
+
+
+.uploadError {
+  padding: 8px 4px; 
+  border: 2px dashed var(--error-color);
+  background: rgba(255, 0, 0, 0.04);
+}

@@ -1,0 +1,59 @@
+@use "@/app/styles/media-queries.scss" as *;
+@use "@/app/styles/vars.scss" as *;
+
+.emptyMessage {
+    flex-direction: column;
+
+    @include tablet-m {
+        flex-direction: row;
+    }
+    img {
+        width: 100%;
+
+        @include tablet-m {
+            width: 350px;
+        }
+    }
+    .quote {
+        width: 30px;
+        align-self: flex-start;
+    }
+    .uppertext {
+        position: relative;
+        display: inline-block;
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        padding: 10px 16px;
+        text-shadow: 1px 1px rgba(255, 255, 255, 0.8);
+        z-index: 1;
+        text-align: center;
+        width: 100%;
+
+        @include tablet-m {
+            width: 400px;
+        }
+
+        &::before {
+            content: "";
+            position: absolute; 
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            transform: skewX(-10deg);
+            z-index: -1;
+            border: 1px solid var(--red-color);
+        }
+    }
+    .shorttext {
+        color: var(--text-color);
+        background: var(--gray-light-color);
+        padding: 0.5rem 1rem;
+        text-align: center;
+        max-width: 100%;
+
+        @include tablet-m {
+            width: 250px;
+        }
+    }
+}

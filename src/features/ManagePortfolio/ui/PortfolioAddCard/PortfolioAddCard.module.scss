@@ -1,0 +1,92 @@
+@use "@/app/styles/media-queries" as *;
+@use "@/app/styles/mixin.scss" as *;
+
+.addCard {
+  width: 100%;
+  height: 120px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.2s;
+
+  @include dashed-border;
+}
+
+.addCard:hover {
+  border-color: #999;
+  background: #f4f4f4;
+  @include dashed-border;
+}
+
+.circle {
+  width: 28px;
+  height: 28px;
+
+  border: 2px solid #777;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  line-height: 1;
+  color: #555;
+}
+
+@include mobile-m {
+  .addCard {
+    height: 130px;
+  }
+
+  .circle {
+    width: 30px;
+    height: 30px;
+    font-size: 25px;
+  }
+}
+
+@include mobile-l {
+  .addCard {
+    height: 140px;
+  }
+
+  .circle {
+    width: 32px;
+    height: 32px;
+    font-size: 26px;
+  }
+}
+
+@include mobile-xl {
+  .addCard {
+    height: 150px;
+  }
+
+  .circle {
+    width: 34px;
+    height: 34px;
+    font-size: 27px;
+  }
+}
+
+@include tablet-m {
+  .addCard {
+    height: 155px;
+  }
+
+  .circle {
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+  }
+}
+
+@include desktop-m {
+  .addCard {
+    height: 160px;
+  }
+}

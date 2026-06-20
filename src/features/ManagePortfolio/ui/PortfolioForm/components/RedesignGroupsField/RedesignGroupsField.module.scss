@@ -1,0 +1,120 @@
+@use "@/app/styles/media-queries.scss" as *;
+
+.warningText {
+  color: var(--error-color);
+  font-size: var(--font-size-xs);
+  font-family: var(--font-lato);
+}
+
+.groupsList {
+  max-height: 500px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: var(--gray-color);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--gray-dark-color);
+  }
+
+  @include tablet-m {
+    max-height: 800px;
+  }
+}
+
+.imagePair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.imageItem {
+  position: relative;
+
+  .previewImage {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+
+    @include tablet-m {
+      height: 220px;
+    }
+  }
+
+  .imageLabel {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: var(--white);
+    padding: 2px 8px;
+    font-size: var(--font-size-xxs);
+    font-family: var(--font-lato);
+    border-radius: 4px;
+  }
+
+  .removeImageBtn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 24px;
+    height: 24px;
+    background: var(--white);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--black-color);
+
+    &:hover {
+      background: var(--gray-light-color);
+    }
+  }
+}
+
+.uploadWrapper {
+  border: 2px dashed var(--gray-color);
+  border-radius: 8px;
+  padding: 30px 16px;
+  text-align: center;
+  background: var(--gray-light-color);
+}
+
+.error {
+  border-color: var(--error-color);
+  background: rgba(255, 0, 0, 0.04);
+}
+
+.uploadHint {
+  color: var(--gray-dark-color);
+  margin-top: 12px;
+  font-size: var(--font-size-xs);
+  font-family: var(--font-lato);
+}
+
+.completeText {
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: var(--font-size-xs);
+  font-family: var(--font-lato);
+}
+
+.errorMessage {
+  color: var(--error-color);
+  padding: 8px 12px;
+  background: var(--gray-light-color);
+  border-radius: 6px;
+  margin-top: 8px;
+  font-size: var(--font-size-xxs);
+  font-family: var(--font-lato);
+  border-left: 2px solid var(--error-color);
+}

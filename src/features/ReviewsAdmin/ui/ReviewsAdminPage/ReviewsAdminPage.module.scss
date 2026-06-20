@@ -1,0 +1,45 @@
+@use "@/app/styles/mixin.scss" as *;
+
+.reviewItem {
+  width: 100%;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  padding: 16px;
+
+  .content {
+    min-width: 0;
+  }
+
+  .meta {
+    color: #8d8d8d;
+    font-size: 12px;
+  }
+
+  .author {
+    font-weight: 700;
+  }
+
+  .actions button {
+    &::after {
+      display: none;
+    }
+  }
+}
+
+.emptyText {
+  color: #8d8d8d;
+}
+
+.addReviewButton {
+  @include button-modal;
+
+  height: 8rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &::after {
+    display: none;
+  }
+}

@@ -1,0 +1,76 @@
+@use "@/app/styles/mixin.scss" as *;
+@use "@/app/styles/media-queries.scss" as *;
+
+.portfolioSection {
+    @include section-style;
+
+    
+    @include mobile-l {
+
+        .imageContainer {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}
+
+.textStyle {
+    text-indent: var(--text-indent);
+}
+
+.portfolioImgBtn {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    display: flex;
+    position: relative;
+    scrollbar-width: thin;
+    padding-bottom: 8px;
+    
+}
+
+.portfolioImgBtn .content {
+    display: flex;
+    
+    
+}
+
+
+.buttonLoadMore {
+    color: var(--text-color);
+    font-size: var(--font-size-xs);
+}
+
+
+.portfolioImgBtn::-webkit-scrollbar {
+    border-radius: 5px;
+    height: 20px;
+    display: block;
+}
+
+.portfolioImgBtn::-webkit-scrollbar-thumb {
+    background-color: var(--gray-color);
+    border-radius: 5px;
+}
+
+/* For Firefox */
+@supports (-moz-appearance: meterbar) {
+    .portfolioImgBtn {
+        scrollbar-width: thin;
+    }
+}
+
+.headingStyle {
+    
+    text-transform: var(--text-uppercase);
+}
+
+
+.imageContainer {
+    
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 32px;
+      
+}
+
+

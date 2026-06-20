@@ -1,0 +1,21 @@
+@use "@/app/styles/mixin.scss" as *;
+
+.addNewPack {
+  @include button-modal;
+
+  height: 8rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &::after {
+    display: none;
+  }
+}
+
+.actionIcons button {
+  &::after {
+    display: none;
+  }
+}

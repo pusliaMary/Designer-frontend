@@ -1,0 +1,16 @@
+@use "@/app/styles/mixin.scss" as *;
+
+.reviewFormContainer {
+  @include modal-style;
+
+  .reviewForm {
+    @include form-style;
+
+    button {
+      width: auto;
+      max-width: 150px;
+      margin: 0 auto;
+      display: block;
+    }
+  }
+}
