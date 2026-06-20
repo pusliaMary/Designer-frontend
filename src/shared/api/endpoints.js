@@ -1,4 +1,4 @@
-export const apiUrl = "https://designer-backend-3.onrender.com/api";
+export const apiUrl = "https://interior-designer-backend-k9ub.onrender.com";
 
 export const endpoints = {
   path: {
@@ -13,3 +13,5 @@ export const endpoints = {
     logout: "/logout",
   },
 };
+
+//import.meta.env.VITE_API_URL
