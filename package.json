@@ -15,6 +15,8 @@
     "@reduxjs/toolkit": "^2.11.2",
     "@techlabteam/useful-hooks": "^1.1.5",
     "aos": "^2.3.4",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
     "i18next": "^25.7.4",
     "i18next-browser-languagedetector": "^8.2.0",
     "i18next-http-backend": "^3.0.2",
