@@ -1,4 +1,4 @@
-export const apiUrl = "https://interior-designer-backend-k9ub.onrender.com";
+export const apiUrl = "https://designer-backend-3.onrender.com";
 
 export const endpoints = {
   path: {
