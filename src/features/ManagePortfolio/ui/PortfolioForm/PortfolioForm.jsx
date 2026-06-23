@@ -224,6 +224,7 @@ export const PortfolioForm = ({ mode = "create", defaultValues, onSubmit }) => {
       {selectedType === PORTFOLIO_TYPE.REDESIGN && (
         <div className={styles.uploadSection}>
           <RedesignGroupsField control={control} />
+          <DesignImagesField control={control} />
         </div>
       )}
 
