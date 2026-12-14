@@ -1,16 +1,39 @@
-# React + Vite
+Olesya Martin Interior Design — Portfolio & Admin Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A commercial fullstack web application built for an interior designer to showcase portfolio projects and manage heavy media content through a private admin dashboard.
+🔗 Live Demo: https://designer-olesya-martin.netlify.app/
 
-Currently, two official plugins are available:
+🌟 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+• Portfolio Showcase: Responsive gallery with custom image display logic, filtering, and pagination optimized for high-resolution interior photography.
+• Private Admin Dashboard: Full CRUD functionality for managing portfolio cases, descriptions, and multi-image uploads.
+• Optimized State & Caching: Client-side state management and data fetching powered by Redux Toolkit & RTK Query, featuring automated cache invalidation upon admin updates.
+• Enterprise-Grade Security: Stateless authentication built with JWT (jose) and HttpOnly / SameSite Cookies to eliminate XSS and CSRF vulnerabilities.
+• Resilient Media & Data Storage: Automated image optimization and cloud delivery via Cloudinary, backed by MongoDB (with local fallback storage for high availability).
 
-## React Compiler
+🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+• Frontend: JavaScript (ES6+), React, Redux Toolkit, RTK Query, Vite, HTML5, CSS3 (SASS), Mobile-first
+• Backend: Node.js, Express.js, REST API (multipart/form-data), Zod validation
+• Database & Cloud: MongoDB, Cloudinary
+• Security: JWT (jose), HttpOnly Cookies, CORS, CSRF protection
+• Tooling & Workflow: Git, Husky, Commitlint, ESLint
 
-## Expanding the ESLint configuration
+👨‍💻 My Role & Contributions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+• Team Coordination: Led a team of 4 developers (task distribution, deadline tracking, code reviews, and troubleshooting).
+• Frontend Architecture: Built the client-side portfolio gallery, pagination logic, and the private admin dashboard.
+• Backend Recovery & Migration: Rebuilt the server-side application from scratch in Node.js/Express and migrated legacy auth to modern jose JWT standards.
+• Deployment: Successfully launched the project into production.
+
+🚀 Getting Started
+
+1. Clone the repository:bash
+git clone https://github.com/pusliaMary/Designer-frontend.git
+
+2. Install dependencies:bash
+npm install
+3. Configure environment variables:
+Create .env.development based on your API and Cloudinary credentials.
+4. Run the development server:bash
+npm run dev
